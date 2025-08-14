@@ -1,0 +1,265 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+ul, li {
+    list-style: none;
+}
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+:root {
+	--black: #2d2d2d;
+	--white: #fff;
+	--green: #009379;
+	--red: #ff6250;
+	--pink: #f3afa8;
+	--grey: #f3f3f3;
+	--yellow: #f7d684;
+    --font-family: "Epilogue", sans-serif;
+    --second-family: "Mulish", sans-serif;
+}
+body {
+    font-family: var(--font-family);  
+    background-color: var(--white);
+}
+.container{
+    width: 1280px;
+    margin: auto;
+}
+.btn{
+padding: 24px 64px;
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+text-align: center;
+color: var(--white);
+background: var(--black);
+}
+/*                 nav starts here                    */
+
+nav {
+    padding:30px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+nav .row{
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul li{
+display: inline-block;
+margin-right: 20px;
+}
+.nav-links{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+}
+/*                      nav ends here                     */
+/*                       banner starts here                */
+#banner{
+    padding: 42px 24px;
+}
+#banner .row{
+    justify-content: space-between;
+    align-items: center;
+}
+.banner-text{
+    width: 60%;
+}
+.banner-img{
+    width: 40%;
+}
+.banner-text h5{
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+margin-top:58px;
+}
+.banner-text h1{
+font-weight: 600;
+font-size: 68px;
+color: var(--black);
+margin: 24px 0;
+}
+.banner-text p{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+margin-bottom: 48px;
+}
+/*                              banner ends here                    */
+/*                       imgLink starts here                       */
+
+#about .row{
+    justify-content: space-between;
+    align-items: center;
+    padding: 68px 42px;
+}
+/*                       design starts here                       */
+
+#design .row{
+    justify-content: space-between;
+    align-items: center;
+    padding: 42px 24px;
+    margin-bottom: 42px;
+}
+#design .card{
+    width: 33.33%;
+    max-width: 320px;
+}
+#design .image{
+    text-align: center;
+}
+#design .image h4{
+font-weight: 600;
+font-size: 27px;
+line-height: 156%;
+text-align: center;
+color: var(--black);
+padding: 42px 0 12px;
+}
+#design .image p{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+text-align: center;
+color: var(--black);
+}
+                                       /* design ends here */
+                                       /* img-card starts here */
+#img-card{
+    padding: 42px 24px;
+    margin-bottom: 42px;
+}  
+#img-card .heading p{
+font-weight: 600;
+font-size: 32px;
+line-height: 131%;
+text-align: center;
+color: var(--black);
+padding: 42px;
+}                                     
+#img-card .row{
+    justify-content: space-between;
+    align-items: center;
+}
+#img-card .card1{
+    width: 33.33%;
+    max-width: 320px;
+}
+#img-card .card1 h5{
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+padding: 24px 0 8px;
+}
+#img-card .card1 p{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+}
+/*                             img-card ends here                             */
+/*                             test starts here                             */
+#test{
+    padding: 42px 24px;
+}
+#test .container h2{
+ padding: 42px 0;
+font-weight: 600;
+font-size: 32px;
+line-height: 131%;
+text-align: center;
+color: var(--black);
+}
+#test .row{
+    justify-content: space-between;
+    align-items: center;
+}
+#test .test-card{
+   
+    padding: 42px;
+    background: var(--grey);
+    margin-bottom: 24px;
+}
+.test-text{
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+margin-bottom: 68px;
+}
+#test .test-card .row{
+    justify-content: start;
+
+}
+.client-info {
+    margin-left:16px;
+}
+.client-info p{
+    margin-top: 11px;
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+}
+.client-info h6{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+}
+/*                             test ends here                             */
+/*                             footer starts here                         */
+#footer{
+    padding: 42px 24px 86px 24px;
+}
+#footer .row{
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-text h2{
+font-weight: 600;
+font-size: 32px;
+line-height: 131%;
+color: var(--black);
+}
+.footer-text p{
+font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+margin: 24px 0 42px;
+}
+#footer .footer-text .row{
+    justify-content: start;
+    align-items: center;
+}
+.footer-text a{
+    margin-right: 24px;
+}
+.footer-info{
+    margin-top: 108px;
+}
+.footer-info input{
+    background: var(--grey);
+    padding: 16px 24px;
+}
+.footer-info .email{
+    margin-top: 12px;
+    margin-bottom: 42px;
+}
